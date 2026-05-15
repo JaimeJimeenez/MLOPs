@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Ignore data and models
+data/
+models/
+wandb/
+cvae-mnist-mlops/
+.DS_Store
+
